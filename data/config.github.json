@@ -2,8 +2,12 @@
   "ai": {
     "provider": "openai",
     "model": "glm-4-flash",
-    "base_url": "https://open.bigmodel.cn/api/pass/v4/",
+    "base_url": "https://open.bigmodel.cn/api/paas/v4/",
     "api_key_env": "OPENAI_API_KEY",
+    "chatgpt_account": null,
+  "extra_body": null,
+  "azure_endpoint_env": null,
+  "api_version": null,
     "temperature": 0.3,
     "max_tokens": 8192,
     "throttle_sec": 1,
